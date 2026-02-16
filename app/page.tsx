@@ -129,6 +129,7 @@ export default function GoldTracker() {
               <tr>
                 <th className="px-6 py-4 text-xs font-bold text-slate-400 uppercase">Date</th>
                 <th className="px-6 py-4 text-xs font-bold text-slate-400 uppercase">Price/g</th>
+                <th className="px-6 py-4 text-xs font-bold text-slate-400 uppercase">Purchase Price</th>
                 <th className="px-6 py-4 text-xs font-bold text-slate-400 uppercase">Weight</th>
                 <th className="px-6 py-4 text-xs font-bold text-slate-400 uppercase text-right">Delete</th>
               </tr>
@@ -138,6 +139,7 @@ export default function GoldTracker() {
                 <tr key={p.$id} className="hover:bg-amber-50/50 transition-colors">
                   <td className="px-6 py-4 font-medium">{new Date(p.date).toLocaleDateString("en-GB")}</td>
                   <td className="px-6 py-4 text-slate-600">₹{p.price_per_gram}</td>
+                  <td className="px-6 py-4 text-slate-600">₹{p.amount}</td>
                   <td className="px-6 py-4 font-bold text-amber-700">{p.weight.toFixed(3)}g</td>
                   <td className="px-6 py-4 text-right">
                     <button onClick={() => handleDelete(p.$id)} className="text-rose-400 hover:text-rose-600 transition-colors">
